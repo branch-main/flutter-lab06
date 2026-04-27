@@ -1,0 +1,59 @@
+{
+  "Flutter Stateless Screen": {
+    "scope": "dart",
+    "prefix": "flscreen",
+    "description": "Crea un Scaffold StatelessWidget para usarlo como pantalla.",
+    "body": [
+      "import 'package:flutter/material.dart';",
+      "",
+      "class ${1:Name}Screen extends StatelessWidget {",
+      "  const ${1:Name}Screen({super.key});",
+      "",
+      "  @override",
+      "  Widget build(BuildContext context) {",
+      "    return Scaffold(",
+      "      appBar: AppBar(",
+      "        title: const Text('${2:Title}'),",
+      "        centerTitle: true,",
+      "      ),",
+      "      body: const Center(",
+      "        child: Text('${2:Title}'),",
+      "      ),",
+      "    );",
+      "  }",
+      "}",
+      ""
+    ]
+  },
+  "Flutter Stateful Screen": {
+    "scope": "dart",
+    "prefix": "flscreenful",
+    "description": "Crea un Scaffold StatefulWidget para usarlo como pantalla.",
+    "body": [
+      "import 'package:flutter/material.dart';",
+      "",
+      "class ${1:Name}Screen extends StatefulWidget {",
+      "  const ${1:Name}Screen({super.key});",
+      "",
+      "  @override",
+      "  State<${1:Name}Screen> createState() => _${1:Name}ScreenState();",
+      "}",
+      "",
+      "class _${1:Name}ScreenState extends State<${1:Name}Screen> {",
+      "  @override",
+      "  Widget build(BuildContext context) {",
+      "    return Scaffold(",
+      "      appBar: AppBar(",
+      "        title: const Text('${2:Title}'),",
+      "        centerTitle: true,",
+      "      ),",
+      "      body: const Center(",
+      "        child: Text('${2:Title}'),",
+      "      ),",
+      "    );",
+      "  }",
+      "}",
+      ""
+    ]
+  }
+}
